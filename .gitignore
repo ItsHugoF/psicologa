@@ -1,0 +1,12 @@
+# Fuentes de versiones anteriores que ya no usa la web
+fonts/atkinson-hyperlegible-next-latin-400-italic.woff2
+fonts/atkinson-hyperlegible-next-latin-400-normal.woff2
+fonts/atkinson-hyperlegible-next-latin-700-normal.woff2
+fonts/atkinson-hyperlegible-next-latin-wght-italic.woff2
+fonts/fraunces-latin-wght-italic.woff2
+fonts/fraunces-latin-wght-normal.woff2
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store

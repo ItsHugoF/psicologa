@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<!--
+  DEMO. Nombre, dirección, precio, años de experiencia y formación son inventados.
+  Las fotos se cargan desde Unsplash (licencia libre). Para publicar, descargarlas a /img. Ver LEEME.md
+-->
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marta Lois, psicóloga en Vigo y online</title>
+  <meta name="description" content="Psicóloga sanitaria en Vigo. Terapia para personas adultas en consulta, por videollamada y por teléfono. Atención especializada a personas ciegas o con baja visión y a sus familias.">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preload" href="fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/gabarito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232747E8'/%3E%3Ccircle cx='12' cy='9' r='3' fill='%23fff'/%3E%3Ccircle cx='20' cy='9' r='3' fill='%23fff'/%3E%3Ccircle cx='12' cy='23' r='3' fill='%23fff'/%3E%3C/svg%3E">
+  <script>
+    (function () {
+      var h = document.documentElement;
+      try {
+        var p = JSON.parse(localStorage.getItem('a11y-prefs') || '{}');
+        if (p.theme && p.theme !== 'light') h.setAttribute('data-theme', p.theme);
+        if (p.text) h.setAttribute('data-text', p.text);
+        ['spacing', 'motion', 'cursor', 'easy', 'links'].forEach(function (k) { if (p[k]) h.classList.add('a11y-' + k); });
+        if (p.motion === false) h.classList.add('a11y-motion-on');
+      } catch (e) {}
+      h.classList.add('js');
+    })();
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <nav class="skip-links" aria-label="Accesos rápidos">
+    <a href="#contenido">Saltar al contenido</a>
+    <a href="#contacto">Ir a pedir cita</a>
+    <a href="#ajustes" data-open-a11y>Ajustes de accesibilidad</a>
+  </nav>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="#inicio">
+        <span class="logo-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="logo-text">Marta Lois <span>Psicóloga</span></span>
+      </a>
+
+      <nav id="menu" class="nav" aria-label="Menú principal">
+        <ul>
+          <li><a href="#ayuda">Con qué te ayudo</a></li>
+          <li><a href="#discapacidad-visual">Discapacidad visual</a></li>
+          <li><a href="#como-trabajo">Cómo trabajo</a></li>
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#preguntas">Preguntas</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="pill pill-soft" data-open-a11y aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="4" r="2.2"/><path d="M4 8.5c2.6.8 5.3 1.2 8 1.2s5.4-.4 8-1.2M12 9.7V15m0 0-3 6m3-6 3 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          Accesibilidad
+        </button>
+        <a class="pill pill-blue header-cta" href="#contacto">Pedir cita</a>
+        <button type="button" class="pill pill-soft menu-toggle" aria-expanded="false" aria-controls="menu">
+          <span class="burger" aria-hidden="true"><i></i><i></i></span>
+          Menú
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+
+    <!-- ===================== PORTADA ===================== -->
+    <section id="inicio" class="hero" aria-labelledby="h-inicio">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1 id="h-inicio" data-split>Terapia psicológica en Vigo y online</h1>
+          <div class="full">
+            <p class="lead">Soy Marta Lois, psicóloga sanitaria. Trabajo con personas adultas que pasan por una época de ansiedad, de tristeza, por una pérdida o por un cambio que no esperaban.</p>
+            <p>Soy ciega, y eso se nota en cómo funciona mi consulta: puedes pedir cita, venir o conectarte como te resulte más fácil, uses o no un lector de pantalla.</p>
+          </div>
+          <div class="easy">
+            <p class="lead">Me llamo Marta y soy psicóloga. Ayudo a personas adultas que lo están pasando mal.</p>
+            <p>Soy ciega. Puedes venir a mi consulta o hablar conmigo por internet o por teléfono.</p>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-blue" href="#contacto">Pedir primera cita</a>
+            <a class="btn btn-line" href="tel:+34600000000">Llamar al 600 000 000</a>
+          </div>
+          <button type="button" class="listen" data-tts hidden>
+            <span class="listen-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span data-tts-label>Escuchar esta página</span>
+          </button>
+        </div>
+
+        <div class="collage">
+          <figure class="ph ph-main" data-animate>
+            <img src="https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?auto=format&amp;fit=crop&amp;w=1000&amp;q=75"
+                 srcset="https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?auto=format&amp;fit=crop&amp;w=600&amp;q=75 600w, https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?auto=format&amp;fit=crop&amp;w=1000&amp;q=75 1000w, https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?auto=format&amp;fit=crop&amp;w=1400&amp;q=75 1400w"
+                 sizes="(min-width: 58em) 40vw, 90vw" width="1000" height="1250"
+                 alt="Dos personas sentadas a una mesa blanca, cada una con una taza de café entre las manos, en mitad de una conversación.">
+          </figure>
+          <figure class="ph ph-small" data-animate>
+            <img src="https://images.unsplash.com/photo-1574887427561-d3d5d58c9273?auto=format&amp;fit=crop&amp;w=700&amp;q=75"
+                 width="700" height="525" loading="lazy"
+                 alt="Unas manos sobre una línea braille conectada a un teclado de ordenador.">
+            <figcaption>Con una línea braille como esta leo los mensajes que me mandas.</figcaption>
+          </figure>
+          <!-- Bocadillo que dice «hola» en braille -->
+          <div class="sticker" aria-hidden="true">
+          <svg class="draw" data-animate viewBox="-4 -2 230 212" focusable="false">
+            <path class="ln" pathLength="1" d="M40,20 H180 A40,40 0 0 1 220,60 V120 A40,40 0 0 1 180,160 H80 L26,206 L38,160 A38,38 0 0 1 0,122 V60 A40,40 0 0 1 40,20 Z" fill="var(--white)"/>
+            <circle class="dt" style="--i:0" cx="27" cy="65" r="7.5"/><circle class="dt" style="--i:1" cx="27" cy="86" r="7.5"/><circle class="dt" style="--i:2" cx="48" cy="86" r="7.5"/>
+            <circle class="dt" style="--i:3" cx="82" cy="65" r="7.5"/><circle class="dt" style="--i:4" cx="82" cy="107" r="7.5"/><circle class="dt" style="--i:5" cx="103" cy="86" r="7.5"/>
+            <circle class="dt" style="--i:6" cx="137" cy="65" r="7.5"/><circle class="dt" style="--i:7" cx="137" cy="86" r="7.5"/><circle class="dt" style="--i:8" cx="137" cy="107" r="7.5"/>
+            <circle class="dt" style="--i:9" cx="192" cy="65" r="7.5"/>
+          </svg>
+          <p>«Hola», en braille</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CON QUÉ TE AYUDO ===================== -->
+    <section id="ayuda" class="section" aria-labelledby="h-ayuda">
+      <div class="wrap">
+        <div class="head-row">
+          <h2 id="h-ayuda" data-split data-animate>Con qué te puedo ayudar</h2>
+          <p class="full">Estos son los motivos más habituales por los que la gente viene a terapia. Si lo tuyo no encaja en ninguno, escríbeme y lo vemos.</p>
+          <p class="easy">Ayudo con estos problemas. Si tienes otro, escríbeme.</p>
+        </div>
+        <ul class="index">
+          <li>
+            <h3>Ansiedad y estrés</h3>
+            <p class="full">Preocupación constante, nervios en el estómago, problemas para dormir o ataques de pánico.</p>
+            <p class="easy">Cuando estás muy nervioso o nerviosa.</p>
+          </li>
+          <li>
+            <h3>Tristeza y desánimo</h3>
+            <p class="full">Cuando llevas semanas sin ganas de nada y te cuesta reconocerte.</p>
+            <p class="easy">Cuando estás triste mucho tiempo.</p>
+          </li>
+          <li>
+            <h3>Duelo</h3>
+            <p class="full">La muerte de alguien cercano, una separación, perder un trabajo o la salud.</p>
+            <p class="easy">Cuando pierdes a alguien o algo importante.</p>
+          </li>
+          <li>
+            <h3>Autoestima</h3>
+            <p class="full">Te exiges demasiado, te cuesta decir que no o no te tratas como tratarías a un amigo.</p>
+            <p class="easy">Cuando no te sientes bien contigo.</p>
+          </li>
+          <li>
+            <h3>Pareja y familia</h3>
+            <p class="full">Discusiones que se repiten, una relación que se ha enfriado o un familiar que te preocupa.</p>
+            <p class="easy">Cuando tienes problemas con tu pareja o tu familia.</p>
+          </li>
+          <li>
+            <h3>Cambios que no esperabas</h3>
+            <p class="full">Un diagnóstico, una jubilación, una mudanza o cualquier etapa que te ha descolocado.</p>
+            <p class="easy">Cuando tu vida cambia de golpe.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== DISCAPACIDAD VISUAL ===================== -->
+    <section id="discapacidad-visual" class="band" aria-labelledby="h-dv">
+      <figure class="band-photo" data-animate>
+        <img src="https://images.unsplash.com/photo-1581597359121-0f69057e2fb1?auto=format&amp;fit=crop&amp;w=1200&amp;q=75"
+             srcset="https://images.unsplash.com/photo-1581597359121-0f69057e2fb1?auto=format&amp;fit=crop&amp;w=700&amp;q=75 700w, https://images.unsplash.com/photo-1581597359121-0f69057e2fb1?auto=format&amp;fit=crop&amp;w=1200&amp;q=75 1200w, https://images.unsplash.com/photo-1581597359121-0f69057e2fb1?auto=format&amp;fit=crop&amp;w=1800&amp;q=75 1800w"
+             sizes="(min-width: 60em) 50vw, 100vw" width="1200" height="800" loading="lazy"
+             alt="Un perro guía golden retriever con su arnés, tumbado entre hojas secas y mirando hacia arriba, atento.">
+      </figure>
+      <div class="band-text">
+        <svg class="draw band-icon" data-animate viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+          <path class="ln" pathLength="1" d="M14,104 Q37,98 60,104 T106,104"/>
+          <path class="ln" pathLength="1" style="--i:1" d="M38,10 L78,88"/>
+          <path class="ln grip" pathLength="1" style="--i:1" d="M36,6 L44,22"/>
+          <path class="ln tip" pathLength="1" style="--i:2" d="M78,88 L84,98"/>
+          <path class="ln" pathLength="1" style="--i:3" d="M74,96 A12,12 0 0 1 96,96"/>
+          <path class="ln" pathLength="1" style="--i:4" d="M66,92 A21,21 0 0 1 104,92"/>
+        </svg>
+        <h2 id="h-dv" data-split data-animate>Si tienes una discapacidad visual</h2>
+        <div class="full">
+          <p class="lead">Sé desde dentro lo que es perder la vista, crecer sin ella o tener que explicar cada día cómo te organizas. Esta parte de mi trabajo es la que más me importa.</p>
+        </div>
+        <div class="easy">
+          <p class="lead">Yo también soy ciega. Entiendo bien lo que te pasa.</p>
+        </div>
+        <dl class="band-list">
+          <div><dt>Cuando la pérdida de visión es reciente</dt><dd>El diagnóstico, el duelo por lo que cambia, el miedo a depender de los demás.</dd></div>
+          <div><dt>Autonomía, estudios y trabajo</dt><dd>Volver a moverte por tu cuenta, retomar lo que dejaste o empezar algo nuevo.</dd></div>
+          <div><dt>Para las familias</dt><dd>Padres, madres, parejas e hijos que quieren ayudar sin sobreproteger.</dd></div>
+          <div><dt>Todo en tu formato</dt><dd>Informes en braille, en audio o en digital accesible. Videollamadas que funcionan con NVDA, JAWS, VoiceOver y TalkBack.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===================== CÓMO TRABAJO ===================== -->
+    <section id="como-trabajo" class="section" aria-labelledby="h-como">
+      <div class="wrap">
+        <div class="head-row">
+          <h2 id="h-como" data-split data-animate>En la consulta, por vídeo o por teléfono</h2>
+          <p>Elige la forma que te resulte más cómoda. Puedes cambiar cuando quieras y el precio es el mismo.</p>
+        </div>
+
+        <ul class="modes">
+          <li class="mode">
+            <figure class="ph" data-animate>
+              <img src="https://images.unsplash.com/photo-1637245048732-adf1a547835e?auto=format&amp;fit=crop&amp;w=800&amp;h=600&amp;q=75" width="800" height="600" loading="lazy"
+                   alt="Una sala luminosa con dos sillones de color mostaza frente a frente y una planta entre ellos.">
+            </figure>
+            <span class="badge" aria-hidden="true">
+              <svg class="draw" data-animate viewBox="0 0 120 100" focusable="false">
+                <rect class="ln" pathLength="1" x="34" y="14" width="52" height="80" rx="6"/>
+                <circle class="ln" pathLength="1" style="--i:2" cx="74" cy="56" r="3.5"/>
+                <path class="ln" pathLength="1" style="--i:1" d="M12,94 H108"/>
+              </svg>
+            </span>
+            <h3>En la consulta</h3>
+            <p>Rúa Exemplo, 12, en Vigo. Entrada sin escalones y ascensor. Tu perro guía siempre puede entrar.</p>
+          </li>
+          <li class="mode">
+            <figure class="ph" data-animate>
+              <img src="https://images.unsplash.com/photo-1628645339131-0c39c7527856?auto=format&amp;fit=crop&amp;w=800&amp;h=600&amp;q=75" width="800" height="600" loading="lazy"
+                   alt="Una mujer con gafas sentada en la mesa de su cocina, con una taza en la mano, hablando y riendo frente a su portátil.">
+            </figure>
+            <span class="badge" aria-hidden="true">
+              <svg class="draw" data-animate viewBox="0 0 120 100" focusable="false">
+                <rect class="ln" pathLength="1" x="20" y="16" width="80" height="54" rx="8"/>
+                <path class="ln" pathLength="1" style="--i:1" d="M8,80 H112 L106,90 H14 Z"/>
+                <circle class="ln" pathLength="1" style="--i:2" cx="60" cy="36" r="9"/>
+                <path class="ln" pathLength="1" style="--i:3" d="M44,62 Q60,46 76,62"/>
+              </svg>
+            </span>
+            <h3>Por videollamada</h3>
+            <p>Desde casa, con un enlace que no necesita instalar nada y funciona con lectores de pantalla.</p>
+          </li>
+          <li class="mode">
+            <figure class="ph" data-animate>
+              <img src="https://images.unsplash.com/photo-1699720213476-0e63f5a4d21c?auto=format&amp;fit=crop&amp;w=800&amp;h=600&amp;q=75" width="800" height="600" loading="lazy"
+                   alt="Una mujer de espaldas con auriculares grandes, sentada junto a una planta, escuchando.">
+            </figure>
+            <span class="badge" aria-hidden="true">
+              <svg class="draw" data-animate viewBox="0 0 120 100" focusable="false">
+                <rect class="ln" pathLength="1" x="38" y="8" width="40" height="80" rx="10"/>
+                <path class="ln" pathLength="1" style="--i:1" d="M52,18 H64"/>
+                <path class="ln" pathLength="1" style="--i:2" d="M88,36 A16,16 0 0 1 88,58"/>
+                <path class="ln" pathLength="1" style="--i:3" d="M96,28 A28,28 0 0 1 96,66"/>
+              </svg>
+            </span>
+            <h3>Por teléfono</h3>
+            <p>Para quien prefiere no usar pantallas o vive lejos de Vigo. Solo hace falta un sitio tranquilo.</p>
+          </li>
+        </ul>
+
+        <div class="steps-wrap">
+          <h3 class="steps-title">Los primeros pasos</h3>
+          <ol class="steps" data-animate>
+            <li><h4>Me escribes o me llamas</h4><p>Por teléfono, WhatsApp, correo o con el formulario de esta página.</p></li>
+            <li><h4>Hablamos 15 minutos, gratis</h4><p>Me cuentas qué te pasa y vemos si puedo ayudarte.</p></li>
+            <li><h4>Primera sesión</h4><p>Con calma, sin tener que preparar nada. De ahí sale un plan para las siguientes.</p></li>
+          </ol>
+          <p class="price">Cada sesión dura 50 minutos y cuesta 55 €.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== RESPIRA ===================== -->
+    <section id="respira" class="section section-tint" aria-labelledby="h-respira">
+      <div class="wrap breathe">
+        <div>
+          <h2 id="h-respira" data-split data-animate>Respira un momento</h2>
+          <p>Si ahora mismo estás con nervios, prueba esto. Dura un minuto y no hace falta mirar la pantalla: te guío con la voz, con un tono que sube al coger aire y baja al soltarlo, o con la vibración del móvil.</p>
+
+          <fieldset class="opts">
+            <legend>Cómo quieres que te guíe</legend>
+            <label class="check"><input type="checkbox" id="guia-voz" checked> <span>Con voz. Si usas lector de pantalla, puedes quitarla y tu lector te irá diciendo cada paso.</span></label>
+            <label class="check"><input type="checkbox" id="guia-sonido" checked> <span>Con un tono suave</span></label>
+            <label class="check"><input type="checkbox" id="guia-vibracion"> <span>Con vibración, en móviles que lo permiten</span></label>
+          </fieldset>
+          <fieldset class="opts">
+            <legend>Ritmo</legend>
+            <label class="check"><input type="radio" name="ritmo" value="4-0-6" checked> <span>Coger aire en 4 segundos y soltarlo en 6</span></label>
+            <label class="check"><input type="radio" name="ritmo" value="4-4-4-4"> <span>Coger aire, aguantar, soltar y esperar, 4 segundos cada cosa</span></label>
+          </fieldset>
+        </div>
+
+        <div class="breathe-stage">
+          <div class="breathe-circle" aria-hidden="true">
+            <span class="ring r1"></span><span class="ring r2"></span>
+            <div class="breathe-core"><span class="breathe-count"></span></div>
+          </div>
+          <p class="breathe-status" id="estado-respiracion">Cuando quieras, pulsa empezar.</p>
+          <button type="button" class="btn btn-blue" id="btn-respirar">Empezar</button>
+          <p class="breathe-note">Puedes pararlo en cualquier momento, también con la tecla Escape.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SOBRE MÍ ===================== -->
+    <section id="sobre-mi" class="section" aria-labelledby="h-sobre">
+      <div class="wrap about">
+        <figure class="portrait">
+          <!-- HUECO PARA SU FOTO: sustituir el SVG por <img src="img/marta.jpg" alt="Descripción real de la foto"> -->
+          <svg class="draw" data-animate viewBox="0 0 300 360" aria-hidden="true" focusable="false">
+            <circle class="fl" cx="150" cy="150" r="96" fill="var(--ochre-soft)"/>
+            <circle class="ln" pathLength="1" cx="150" cy="132" r="46"/>
+            <path class="ln" pathLength="1" style="--i:1" d="M62,330 C62,250 100,214 150,214 C200,214 238,250 238,330"/>
+          </svg>
+          <figcaption>Aquí irá una foto de Marta en la consulta.</figcaption>
+        </figure>
+        <div>
+          <h2 id="h-sobre" data-split data-animate>Sobre mí</h2>
+          <div class="full prose">
+            <p>Soy psicóloga sanitaria colegiada y llevo más de diez años trabajando con personas adultas, primero en una asociación y desde 2019 en mi propia consulta.</p>
+            <p>Soy ciega. Eso no me hace mejor ni peor psicóloga, pero me ha enseñado a escuchar con mucha atención y a saber lo cansado que es tener que adaptarte siempre tú a los demás.</p>
+          </div>
+          <div class="easy prose">
+            <p>Soy psicóloga desde hace más de diez años.</p>
+            <p>Soy ciega. Sé escuchar con mucha atención.</p>
+          </div>
+          <blockquote class="quote"><p>En mi consulta es al revés: me adapto yo.</p></blockquote>
+          <div class="full prose">
+            <p>Trabajo con terapia cognitivo-conductual y terapia de aceptación y compromiso. Son enfoques con buena evidencia y muy prácticos: desde la primera sesión sales con algo concreto que probar.</p>
+          </div>
+          <h3 class="sub">Formación</h3>
+          <ul class="plain">
+            <li>Grado en Psicología.</li>
+            <li>Máster en Psicología General Sanitaria.</li>
+            <li>Especialización en duelo y en adaptación a la discapacidad.</li>
+            <li>Colegiada en el Colexio Oficial de Psicoloxía de Galicia, número G-0000.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PREGUNTAS ===================== -->
+    <section id="preguntas" class="section section-tint" aria-labelledby="h-preguntas">
+      <div class="wrap faq-grid">
+        <div class="faq-side">
+          <h2 id="h-preguntas" data-split data-animate>Preguntas que me hacen a menudo</h2>
+          <figure class="ph ph-faq" data-animate>
+            <img src="https://images.unsplash.com/photo-1633945984522-a19268cc75ad?auto=format&amp;fit=crop&amp;w=700&amp;h=800&amp;q=75" width="700" height="800" loading="lazy"
+                 alt="Una taza de té humeante sobre una mesa, junto a una ventana con luz de la tarde.">
+          </figure>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>¿Tengo que preparar algo para la primera sesión?</summary>
+            <p>No. Con que vengas, o te conectes, es suficiente. Si te ayuda, puedes apuntar antes lo que quieres contar.</p>
+          </details>
+          <details>
+            <summary>Uso lector de pantalla. ¿Podré conectarme a la videollamada?</summary>
+            <p>Sí. Te mando un enlace por correo o WhatsApp y entras sin instalar nada. Si quieres, hacemos una prueba un día antes.</p>
+          </details>
+          <details>
+            <summary>No tengo ninguna discapacidad. ¿También puedo ir?</summary>
+            <p>Claro. La mayoría de las personas que atiendo no tienen ninguna discapacidad. Todo lo que he adaptado sirve para cualquiera.</p>
+          </details>
+          <details>
+            <summary>¿Lo que cuento es confidencial?</summary>
+            <p>Sí. Estoy obligada por el secreto profesional. Solo hay excepciones si hay un riesgo grave para tu vida o la de otra persona, y te lo explico desde el primer día.</p>
+          </details>
+          <details>
+            <summary>¿Me das factura?</summary>
+            <p>Sí, de cada sesión. Algunos seguros de salud la reembolsan; pregunta en el tuyo.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACTO ===================== -->
+    <section id="contacto" class="section" aria-labelledby="h-contacto">
+      <div class="wrap contact">
+        <div class="contact-info">
+          <h2 id="h-contacto" data-split data-animate>Pide cita</h2>
+          <p>Contesto en menos de dos días laborables. Si prefieres hablar ya, llama.</p>
+          <ul class="ways">
+            <li><a href="tel:+34600000000"><span class="way-label">Teléfono</span><span class="way-value">600 000 000</span></a></li>
+            <li><a href="https://wa.me/34600000000"><span class="way-label">WhatsApp</span><span class="way-value">Mandar un mensaje</span></a></li>
+            <li><a href="mailto:hola@martalois.es"><span class="way-label">Correo</span><span class="way-value">hola@martalois.es</span></a></li>
+          </ul>
+          <p class="address">Rúa Exemplo, 12, primero. 36201 Vigo.<br>De lunes a viernes, de 9 a 14 y de 16 a 20.</p>
+        </div>
+
+        <div class="form-card">
+          <h3 id="h-form">Déjame tus datos y te contacto yo</h3>
+
+          <div class="error-summary" id="resumen-errores" tabindex="-1" hidden>
+            <h4>Falta algún dato</h4>
+            <ul></ul>
+          </div>
+          <div class="form-success" id="form-ok" tabindex="-1" hidden>
+            <h4>Mensaje enviado</h4>
+            <p>Te contestaré por la vía que has elegido en menos de dos días laborables.</p>
+          </div>
+
+          <form id="form-cita" action="enviar.php" method="post" novalidate aria-labelledby="h-form">
+            <div class="field">
+              <label for="f-nombre">Nombre <span class="req">(obligatorio)</span></label>
+              <input id="f-nombre" name="nombre" type="text" autocomplete="name" required aria-describedby="e-nombre">
+              <p class="field-error" id="e-nombre" hidden></p>
+            </div>
+
+            <fieldset class="field">
+              <legend>Cómo prefieres que te conteste</legend>
+              <div class="choices">
+                <label class="choice"><input type="radio" name="via" value="telefono" checked> <span>Llamada</span></label>
+                <label class="choice"><input type="radio" name="via" value="whatsapp"> <span>WhatsApp</span></label>
+                <label class="choice"><input type="radio" name="via" value="email"> <span>Correo</span></label>
+              </div>
+            </fieldset>
+
+            <div class="field">
+              <label for="f-telefono">Teléfono <span class="req" data-req-phone>(obligatorio)</span></label>
+              <input id="f-telefono" name="telefono" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="e-telefono">
+              <p class="field-error" id="e-telefono" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="f-email">Correo electrónico <span class="req" data-req-email hidden>(obligatorio)</span></label>
+              <input id="f-email" name="email" type="email" autocomplete="email" aria-describedby="e-email">
+              <p class="field-error" id="e-email" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="f-mensaje">Si quieres, cuéntame en pocas palabras qué te pasa</label>
+              <textarea id="f-mensaje" name="mensaje" rows="4"></textarea>
+            </div>
+
+            <div class="field">
+              <label for="f-adaptacion">¿Necesitas alguna adaptación?</label>
+              <p class="help" id="ayuda-adaptacion">Por ejemplo, intérprete de lengua de signos o documentos en braille.</p>
+              <input id="f-adaptacion" name="adaptacion" type="text" aria-describedby="ayuda-adaptacion">
+            </div>
+
+            <div class="hp" aria-hidden="true">
+              <label for="f-web">No rellenes este campo</label>
+              <input id="f-web" name="web" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="field">
+              <label class="check">
+                <input type="checkbox" id="f-privacidad" name="privacidad" required aria-describedby="e-privacidad">
+                <span>Acepto la <a href="privacidad.html">política de privacidad</a> <span class="req">(obligatorio)</span></span>
+              </label>
+              <p class="field-error" id="e-privacidad" hidden></p>
+            </div>
+
+            <button type="submit" class="btn btn-blue">Enviar</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-name">Marta Lois</p>
+        <p>Psicóloga sanitaria, colegiada G-0000.<br>Centro sanitario inscrito con el número C.00.0000.</p>
+      </div>
+      <nav aria-label="Información legal">
+        <ul>
+          <li><a href="accesibilidad.html">Declaración de accesibilidad</a></li>
+          <li><a href="aviso-legal.html">Aviso legal</a></li>
+          <li><a href="privacidad.html">Privacidad</a></li>
+          <li><a href="cookies.html">Cookies</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>Si estás pensando en hacerte daño, llama al <a href="tel:024">024</a>. Es gratis y atiende a cualquier hora. En una emergencia, llama al <a href="tel:112">112</a>.</p>
+      <p>Esta web no usa cookies de seguimiento. Tus ajustes de accesibilidad se guardan solo en tu dispositivo. Fotografías de <a href="https://unsplash.com">Unsplash</a>.</p>
+    </div>
+  </footer>
+
+  <!-- ===================== AJUSTES DE ACCESIBILIDAD ===================== -->
+  <dialog id="ajustes" class="panel" aria-labelledby="h-panel">
+    <div class="panel-head">
+      <h2 id="h-panel">Ajustes de accesibilidad</h2>
+      <button type="button" class="pill pill-soft" data-close-a11y>Cerrar</button>
+    </div>
+    <p class="panel-intro">Los cambios se aplican al momento y se guardan en este dispositivo.</p>
+
+    <form class="panel-body" method="dialog">
+      <fieldset class="opt">
+        <legend>Tamaño del texto</legend>
+        <div class="seg">
+          <label><input type="radio" name="text" value="100"><span>Normal</span></label>
+          <label><input type="radio" name="text" value="125"><span>Grande</span></label>
+          <label><input type="radio" name="text" value="150"><span>Muy grande</span></label>
+          <label><input type="radio" name="text" value="200"><span>Doble</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="opt">
+        <legend>Colores</legend>
+        <div class="seg">
+          <label><input type="radio" name="theme" value="light"><span>Claro</span></label>
+          <label><input type="radio" name="theme" value="contrast"><span>Más contraste</span></label>
+          <label><input type="radio" name="theme" value="dark"><span>Oscuro</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="opt">
+        <legend>Lectura</legend>
+        <label class="switch"><input type="checkbox" role="switch" name="easy"><span class="sw" aria-hidden="true"></span><span>Lectura fácil</span></label>
+        <label class="switch"><input type="checkbox" role="switch" name="spacing"><span class="sw" aria-hidden="true"></span><span>Más espacio entre letras y líneas</span></label>
+        <label class="switch"><input type="checkbox" role="switch" name="ruler"><span class="sw" aria-hidden="true"></span><span>Guía de lectura que sigue al ratón</span></label>
+      </fieldset>
+      <fieldset class="opt">
+        <legend>Navegación</legend>
+        <label class="switch"><input type="checkbox" role="switch" name="links"><span class="sw" aria-hidden="true"></span><span>Marcar enlaces y botones</span></label>
+        <label class="switch"><input type="checkbox" role="switch" name="cursor"><span class="sw" aria-hidden="true"></span><span>Cursor grande</span></label>
+        <label class="switch"><input type="checkbox" role="switch" name="motion"><span class="sw" aria-hidden="true"></span><span>Quitar animaciones</span></label>
+      </fieldset>
+      <div class="panel-actions">
+        <button type="button" class="btn btn-line" data-tts hidden><span data-tts-label>Escuchar esta página</span></button>
+        <button type="button" class="btn btn-line" id="a11y-reset">Volver a lo normal</button>
+        <button type="submit" class="btn btn-blue">Hecho</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="ruler" aria-hidden="true"></div>
+  <div class="visually-hidden" id="avisos" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
